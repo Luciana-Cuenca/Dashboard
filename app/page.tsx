@@ -190,8 +190,6 @@ export default function Dashboard() {
 
             </div>
 
-
-
             <div className="bg-white p-6 rounded-2xl flex items-center gap-4 shadow-sm">
 
               <div className="w-12 h-12 rounded-xl bg-indigo-100 flex items-center justify-center">
@@ -207,8 +205,6 @@ export default function Dashboard() {
               </div>
 
             </div>
-
-
 
             <div className="bg-white p-6 rounded-2xl flex items-center gap-4 shadow-sm">
 
@@ -250,8 +246,6 @@ export default function Dashboard() {
 
               </div>
 
-
-
               <div className="flex items-center gap-4 mb-6">
 
                 <div className="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center">
@@ -270,10 +264,6 @@ export default function Dashboard() {
 
               </div>
 
-
-
-              {/* HEADER GRAFICA */}
-
               <div className="flex justify-between items-center mb-2">
 
                 <p className="text-sm text-gray-500">
@@ -286,10 +276,6 @@ export default function Dashboard() {
 
               </div>
 
-
-
-              {/* GRAFICA */}
-
               <svg viewBox="0 0 400 150" className="w-full h-40">
 
                 <line x1="0" y1="130" x2="400" y2="130" stroke="#e5e7eb"/>
@@ -298,10 +284,7 @@ export default function Dashboard() {
                 <line x1="0" y1="10" x2="400" y2="10" stroke="#e5e7eb"/>
 
                 <path
-                  d="M0 130 
-                     C50 40, 90 40, 120 90
-                     S200 20, 250 80
-                     S320 120, 400 20"
+                  d="M0 130 C50 40, 90 40, 120 90 S200 20, 250 80 S320 120, 400 20"
                   fill="none"
                   stroke="#5b5ce2"
                   strokeWidth="3"
@@ -309,10 +292,6 @@ export default function Dashboard() {
                 />
 
               </svg>
-
-
-
-              {/* DIAS */}
 
               <div className="flex items-center justify-between mt-4 text-sm text-gray-500">
 
@@ -361,7 +340,7 @@ export default function Dashboard() {
 
 
 
-              {/* CONVERSION */}
+              {/* CONVERSION (ARREGLADO) */}
 
               <div className="bg-white p-6 rounded-2xl text-center shadow-sm">
 
@@ -374,14 +353,17 @@ export default function Dashboard() {
                     stroke="#e5e7eb"
                     strokeWidth="20"
                     fill="none"
+                    strokeLinecap="round"
                   />
 
                   <path
-                    d="M10 100 A90 90 0 0 1 140 40"
+                    d="M10 100 A90 90 0 0 1 190 100"
                     stroke="#5b5ce2"
                     strokeWidth="20"
                     fill="none"
                     strokeLinecap="round"
+                    strokeDasharray="283"
+                    strokeDashoffset="118"
                   />
 
                 </svg>
